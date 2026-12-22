@@ -1,0 +1,35 @@
+FIZZOS BOOTHOME v0.2 — CARA TERMUX (REDMI 4A / ANDROID 7+)
+
+PENTING
+- Paket source ini belum berisi APK siap instal.
+- Android tetap menjalankan MIUI saat boot; setelah boot selesai, Android akan membuka launcher default yang dipilih.
+- Tanpa root/UBL, Termux tidak dapat memasang APK diam-diam atau mengubah launcher default tanpa konfirmasi pengguna.
+
+A. BUILD APK
+1. Buat repository GitHub baru bernama FizzOS-BootHome.
+2. Upload seluruh isi folder proyek ini ke root repository, termasuk .github/workflows/android.yml.
+3. Buka Actions -> Build FizzOS Launcher APK -> Run workflow.
+4. Setelah build sukses, download artifact FizzOS-Launcher-APK.
+5. Ekstrak artifact, lalu salin FizzOS-Launcher.apk ke folder Download di HP.
+
+B. BUKA INSTALLER DARI TERMUX
+1. Ekstrak ZIP proyek ini di HP.
+2. Buka Termux, masuk ke folder hasil ekstrak. Contoh:
+   cd ~/storage/downloads/FizzOS-BootHome-v0.2
+3. Jalankan:
+   bash termux-open-apk.sh
+   Skrip juga mencari APK di folder Download. Jika installer Android terbuka, tekan Install.
+4. Jika diminta, izinkan instalasi dari sumber ini di Pengaturan Android.
+
+C. JADIKAN FIZZOS HOME DEFAULT
+1. Tekan tombol Home setelah instalasi.
+2. Pilih FizzOS Launcher lalu pilih Always/Selalu jika pemilih muncul.
+3. Jika tidak muncul, buka FizzOS -> tombol PILIH HOME, lalu pilih FizzOS Launcher pada pengaturan Home.
+   Pada MIUI, nama/lokasi menu dapat berbeda. Cari 'Aplikasi default', 'Layar utama', atau 'Launcher'.
+4. Restart HP untuk mencoba. Setelah Android selesai menyala, Home seharusnya memakai FizzOS jika sudah dijadikan default.
+
+PEMULIHAN
+Kalau ingin kembali, buka Setelan MIUI -> Aplikasi default / Layar utama dan pilih launcher MIUI/System Launcher. Jika tidak ketemu, hapus FizzOS Launcher dari Setelan -> Aplikasi.
+
+BATASAN
+FizzOS ini adalah launcher Android, bukan OS/kernel baru. Animasi boot sebelum Android siap tidak berubah. Jangan hapus/nonaktifkan System Launcher MIUI selama pengujian.
